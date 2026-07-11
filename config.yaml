@@ -1,0 +1,15 @@
+raw_data_path: "data/raw/spotify_songs.csv"
+n_clusters: 5
+test_track_name: "Blinding Lights"
+feature_columns:
+  - 'danceability'
+  - 'energy'
+  - 'key'
+  - 'loudness'
+  - 'mode'
+  - 'speechiness'
+  - 'acousticness'
+  - 'instrumentalness'
+  - 'liveness'
+  - 'valence'
+  - 'tempo'
